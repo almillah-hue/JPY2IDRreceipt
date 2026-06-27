@@ -9,5 +9,5 @@ Features
 - Food and care category mapping
 - JPY to IDR conversion
 
-JPY2IDR is a hackathon project that converts Japanese grocery receipts into an Indonesian expense report.
+JPY2IDR is a hackathon project (Gemini AI Hackathon Google for Developers X AI Builders, Google Shibuya Japan) that converts Japanese grocery receipts into an Indonesian expense report.
 
